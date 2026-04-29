@@ -46,14 +46,59 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Form1.cs">
+    <Compile Include="FormAcompanhamentos.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Form1.Designer.cs">
-      <DependentUpon>Form1.cs</DependentUpon>
+    <Compile Include="FormAcompanhamentos.Designer.cs">
+      <DependentUpon>FormAcompanhamentos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormBebidas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormBebidas.Designer.cs">
+      <DependentUpon>FormBebidas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormClienteADM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormClienteADM.Designer.cs">
+      <DependentUpon>FormClienteADM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCombos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCombos.Designer.cs">
+      <DependentUpon>FormCombos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormEscolha.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormEscolha.Designer.cs">
+      <DependentUpon>FormEscolha.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormLanche.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLanche.Designer.cs">
+      <DependentUpon>FormLanche.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="FormAcompanhamentos.resx">
+      <DependentUpon>FormAcompanhamentos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormBebidas.resx">
+      <DependentUpon>FormBebidas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCombos.resx">
+      <DependentUpon>FormCombos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormEscolha.resx">
+      <DependentUpon>FormEscolha.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLanche.resx">
+      <DependentUpon>FormLanche.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
@@ -62,6 +107,7 @@
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
     </Compile>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
@@ -75,6 +121,45 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\x classico.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\x bacon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\x tudo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\x tudao.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\refrilata.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\refri2l.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\refri2l1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cerveja.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\suco.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\onionrings.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\batatafrita.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\comborings.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\comboartesanal.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

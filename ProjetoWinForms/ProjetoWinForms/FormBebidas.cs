@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace ProjetoWinForms
 {
-    public partial class Form1 : Form
+    public partial class FormBebidas : Form
     {
-        public Form1()
+        public FormBebidas()
         {
             InitializeComponent();
         }
